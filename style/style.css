@@ -434,8 +434,8 @@ body {
 
 /* =========================================
    13. CELULAR
-   La tarjeta ocupa toda la pantalla, sin bordes
-   redondeados, y el fondo es del mismo color
+   La tarjeta ocupa toda la pantalla, con las esquinas
+   de arriba redondeadas, y el fondo es del mismo color
    que la tarjeta para que no se note el final.
    ========================================= */
 @media (max-width: 500px) {
@@ -446,7 +446,7 @@ body {
   }
 
   .card {
-    border-radius: 0;
+    border-radius: 24px 24px 0 0;   /* esquinas de arriba redondeadas, las de abajo rectas */
     box-shadow: none;
   }
 }
