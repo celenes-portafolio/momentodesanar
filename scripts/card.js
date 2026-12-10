@@ -44,13 +44,13 @@ Object.keys(socialButtons).forEach(function (network) {
 
 
 /* ----- Guarda mi contacto -----
-   Celular: descarga la vCard.
+   Celular: abre el archivo file/contact.vcf.
    Computadora: abre la ventana con el código QR. */
 const vcard = buildVCard(CONFIG.contact);
 
 document.getElementById("btnContact").addEventListener("click", function () {
   if (isMobile()) {
-    downloadVCard(vcard, CONFIG.vcardFileName);
+    openVCardFile(CONFIG.vcardFile);
   } else {
     drawQR("qrBox", vcard);
     openModal("qrModal", "btnCloseQr");

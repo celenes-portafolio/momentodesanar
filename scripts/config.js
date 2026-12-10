@@ -43,7 +43,7 @@ const CONFIG = {
   whatsapp: {
     // Número con código de país, solo números, sin espacios ni +
     // Ejemplo Colombia: "573001234567"
-    number: "",
+    number: "573142955762",
     // Mensaje que aparece escrito al abrir el chat
     message: "Hola Sonia, vengo de tu tarjeta digital y me gustaría más información."
   },
@@ -63,19 +63,27 @@ const CONFIG = {
   // Esto es lo que se guarda en el celular de la persona.
   // Lo que dejes vacío ("") no aparece en el contacto.
   contact: {
-    firstName: "Sonia",
-    lastName: "",
+    firstName: "Sonia María",
+    lastName: "Ramírez",
     company: "Momento de Sanar",
     jobTitle: "Psicóloga",
-    phone: "",            // con código de país, ejemplo: "+57 300 123 4567"
+    phone: "+57 314 295 5762",   // con código de país, ejemplo: "+57 300 123 4567"
     email: "",
-    website: "https://momentodesanar.klickscreatives.co.uk",
+    website: "",          // vacío: el contacto no lleva página web
     address: "",          // ejemplo: "Calle 10 # 20-30, Consultorio 201"
     city: "",
     country: "",
     note: "Acompañamiento psicológico para tu bienestar emocional."
   },
 
-  // Nombre del archivo que se descarga (sin espacios ni tildes)
-  vcardFileName: "momento-de-sanar.vcf"
+  // Nombre del archivo que se descarga en computadora (sin espacios ni tildes)
+  vcardFileName: "momento-de-sanar.vcf",
+
+  // Archivo de contacto que se abre en el CELULAR (iPhone y Android).
+  // IMPORTANTE: si cambias los datos de contacto de arriba, actualiza también este archivo:
+  //   1. Abre index.html en tu computadora.
+  //   2. Toca "Guarda mi contacto" → "O descárgalo en esta computadora".
+  //   3. Renombra el archivo descargado a contact.vcf y reemplázalo en la carpeta file.
+  //   4. Cambia el número de versión de abajo (?v=1 → ?v=2) para que los celulares vean el nuevo.
+  vcardFile: "file/contact.vcf?v=1"
 };

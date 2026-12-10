@@ -145,15 +145,16 @@ function buildVCard(c) {
   return lines.join("\r\n");
 }
 
-/* Descarga la vCard como archivo .vcf
-   - iPhone: se abre directo la pantalla para guardar el contacto.
-   - Android y computadora: se descarga el archivo y la persona
-     lo toca para guardarlo (Android no deja abrir Contactos directo). */
+/* Abre el archivo .vcf real que está en la carpeta file (para celular)
+   - iPhone: se abre la ficha del contacto con "Crear contacto nuevo".
+   - Android: se descarga el archivo y la persona lo toca para guardarlo
+     (Android no deja abrir Contactos directo desde una página web). */
+function openVCardFile(path) {
+  window.location.href = path;
+}
+
+/* Arma y descarga la vCard con los datos de config.js (para computadora) */
 function downloadVCard(vcard, fileName) {
-  if (isIOS()) {
-    window.location.href = "data:text/vcard;charset=utf-8," + encodeURIComponent(vcard);
-    return;
-  }
   const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
