@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!-- =========================================
+     TARJETA DIGITAL · MOMENTO DE SANAR
+     Página principal de la tarjeta de Sonia.
+     Aquí está la estructura: banner, textos,
+     botones, redes sociales y footer.
+     Los enlaces NO se cambian aquí: se cambian
+     en scripts/config.js
+     ========================================= -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Momento de Sanar · Acompañamiento psicológico</title>
+  <meta name="description" content="Dispuestos a escucharte. Acompañamiento psicológico para tu bienestar emocional.">
+  <meta name="theme-color" content="#345b59">
+
+  <!-- Vista previa al compartir el enlace (WhatsApp, Facebook…) -->
+  <meta property="og:title" content="Momento de Sanar">
+  <meta property="og:description" content="Acompañamiento psicológico para tu bienestar emocional.">
+  <meta property="og:image" content="https://momentodesanar.klickscreatives.co.uk/images/banner.png">
+  <meta property="og:url" content="https://momentodesanar.klickscreatives.co.uk/">
+
+  <!-- Favicon (el iconito de la pestaña) -->
+  <link rel="icon" type="image/png" href="images/favicon.png?v=1">
+  <link rel="apple-touch-icon" href="images/favicon.png?v=1">
+
+  <!-- Fuente Montserrat desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Estilos (cambia ?v=1 por ?v=2, ?v=3… cada vez que modifiques el CSS) -->
+  <link rel="stylesheet" href="style/style.css?v=1">
+</head>
+<body>
+
+  <!-- Contenedor que el JavaScript escala para que la tarjeta quepa en la pantalla -->
+  <div class="stage" id="stage">
+    <main class="card" id="card">
+
+      <!-- ===== BANNER Y LOGO ===== -->
+      <header class="banner">
+        <img class="logo" src="images/logo.png" alt="Momento de Sanar" width="150" height="60">
+      </header>
+
+      <!-- ===== TEXTOS DE PRESENTACIÓN ===== -->
+      <section class="intro">
+        <h1>Dispuestos a escucharte</h1>
+        <p>Acompañamiento psicológico<br>para tu bienestar emocional.</p>
+      </section>
+
+      <!-- ===== BOTÓN PRINCIPAL ===== -->
+      <button type="button" class="btn-main" id="btnAppointment">
+        <img src="images/buttons/bt_calendar.png" alt="" width="42" height="42">
+        <span class="btn-main-text">Agenda tu cita</span>
+      </button>
+
+      <!-- ===== LISTA DE BOTONES ===== -->
+      <nav class="btn-list" aria-label="Opciones">
+        <button type="button" class="btn-row" id="btnLocation">
+          <img src="images/buttons/bt_location.png" alt="" width="42" height="42">
+          <span>Dirección del consultorio</span>
+        </button>
+        <button type="button" class="btn-row" id="btnChat">
+          <img src="images/buttons/bt_chat.png" alt="" width="42" height="42">
+          <span>Chatea conmigo</span>
+        </button>
+        <button type="button" class="btn-row" id="btnServices">
+          <img src="images/buttons/bt_services.png" alt="" width="42" height="42">
+          <span>Conoce mis servicios</span>
+        </button>
+        <button type="button" class="btn-row" id="btnAbout">
+          <img src="images/buttons/bt_about.png" alt="" width="42" height="42">
+          <span>Conoce más sobre mí</span>
+        </button>
+        <button type="button" class="btn-row" id="btnFaq">
+          <img src="images/buttons/bt_faq.png" alt="" width="42" height="42">
+          <span>Preguntas frecuentes</span>
+        </button>
+        <button type="button" class="btn-row" id="btnContact">
+          <img src="images/buttons/bt_contact.png" alt="" width="42" height="42">
+          <span>Guarda mi contacto</span>
+        </button>
+      </nav>
+
+      <!-- ===== REDES SOCIALES ===== -->
+      <section class="social">
+        <h2>Conecta con nosotros</h2>
+        <div class="social-icons">
+          <button type="button" class="btn-social" id="btnFacebook" aria-label="Facebook">
+            <img src="images/buttons/bt_facebook.png" alt="" width="36" height="36">
+          </button>
+          <button type="button" class="btn-social" id="btnInstagram" aria-label="Instagram">
+            <img src="images/buttons/bt_instagram.png" alt="" width="36" height="36">
+          </button>
+          <button type="button" class="btn-social" id="btnTiktok" aria-label="TikTok">
+            <img src="images/buttons/bt_tiktok.png" alt="" width="36" height="36">
+          </button>
+          <button type="button" class="btn-social" id="btnYoutube" aria-label="YouTube">
+            <img src="images/buttons/bt_youtube.png" alt="" width="36" height="36">
+          </button>
+          <button type="button" class="btn-social" id="btnLinkedin" aria-label="LinkedIn">
+            <img src="images/buttons/bt_linkedin.png" alt="" width="36" height="36">
+          </button>
+          <button type="button" class="btn-social" id="btnSpotify" aria-label="Spotify">
+            <img src="images/buttons/bt_spotify.png" alt="" width="36" height="36">
+          </button>
+        </div>
+      </section>
+
+      <!-- ===== FOOTER (tu firma) ===== -->
+      <footer class="footer">
+        <a href="https://klickscreatives.co.uk" target="_blank" rel="noopener">Powered By Klicks Creatives UK</a>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- ===== VENTANA CON EL CÓDIGO QR (solo en computadora) ===== -->
+  <div class="modal" id="qrModal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="qrTitle">
+      <button type="button" class="modal-close" id="btnCloseQr" aria-label="Cerrar">&times;</button>
+      <h2 id="qrTitle">Guarda mi contacto</h2>
+      <p>Escanea este código con la cámara de tu celular para guardar el contacto.</p>
+      <div class="qr" id="qrBox"></div>
+      <button type="button" class="btn-download" id="btnDownloadVcard">O descárgalo en esta computadora</button>
+    </div>
+  </div>
+
+  <!-- Mensajito temporal (por ejemplo, "enlace pendiente") -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts: primero la configuración, luego las funciones, al final la tarjeta.
+       Cambia ?v=1 por ?v=2 cuando modifiques alguno. -->
+  <script src="scripts/qrcode.js?v=1"></script>
+  <script src="scripts/config.js?v=1"></script>
+  <script src="scripts/common.js?v=1"></script>
+  <script src="scripts/card.js?v=1"></script>
+</body>
+</html>
